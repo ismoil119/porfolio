@@ -570,3 +570,233 @@ footer {
     cursor: pointer;
     box-shadow: 0px 8px 30px rgba(63, 142, 0, 0.3);
 }
+@media (max-width: 1024px) {
+    .section,
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding-left: 40px;
+        padding-right: 40px;
+        height: auto;
+    }
+
+    .section {
+        padding-bottom: 50px;
+    }
+
+    .section3,
+    .section4,
+    .section5 {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    main,
+    .main2,
+    .main3 {
+        gap: 50px;
+    }
+
+    .isi_ok {
+        width: 100%;
+    }
+}
+
+/* ===== АДАПТИВ ДЛЯ ТЕЛЕФОНОВ (до 768px) ===== */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Убираем ручные переносы <br> в текстах, чтобы на телефоне текст красиво переносился сам */
+    p br {
+        display: none;
+    }
+
+    .section,
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .section {
+        padding-top: 0;
+    }
+
+    /* Навигация */
+    nav {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav_l {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        font-size: 14px;
+    }
+
+    .nav_r {
+        gap: 20px;
+    }
+
+    /* Первый экран (Hero) */
+    .section main {
+        flex-direction: column-reverse;
+        padding-top: 30px;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .section .main_r {
+        align-items: center;
+        text-align: center;
+        padding-top: 0;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .section .main_r h1 {
+        font-size: 30px;
+    }
+
+    .section .main_r > button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .section .main_l {
+        padding-top: 0;
+        width: 100%;
+    }
+
+    .section .main_l img {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+    }
+
+    /* Футер с логотипами (Worked with) */
+    footer {
+        margin-top: 40px;
+        align-items: center;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .qal button {
+        width: 130px;
+        height: 40px;
+    }
+
+    /* Заголовки секций */
+    .tepasi,
+    .asi,
+    .tepasi5 {
+        padding-top: 0;
+        width: 100%;
+    }
+
+    .tepasi h1,
+    .asi h1,
+    .tepasi5 h1 {
+        font-size: 28px;
+    }
+
+    /* Секция 2 (Case Studies) */
+    .section2 main,
+    .main3 {
+        flex-direction: column-reverse;
+        padding-top: 40px;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .main2 {
+        flex-direction: column;
+        padding-top: 40px;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .section2 .main_l,
+    .section2 .main_r {
+        width: 100%;
+        padding-top: 0;
+        align-items: flex-start;
+    }
+
+    .section2 main .main_l > button,
+    .main2 .main_r > button,
+    .main3 .main_l > button {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    /* Все картинки в карточках делаем резиновыми */
+    .main_l img,
+    .main_r img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Секция 3 (Testimonials) */
+    .nima {
+        flex-direction: column;
+        width: 100%;
+        gap: 25px;
+        padding-top: 25px;
+    }
+
+    .isi {
+        width: 100%;
+        height: auto;
+        padding: 25px 20px;
+    }
+
+    .isi_ok {
+        width: 100%;
+        height: auto;
+        padding-top: 20px;
+    }
+
+    /* Секция 4 (Recent Work) */
+    .main1 {
+        flex-direction: column;
+        width: 100%;
+        gap: 35px;
+    }
+
+    .section4 .main_l,
+    .section4 .main_r {
+        width: 100%;
+        padding-top: 25px;
+    }
+
+    .section4 .main_l button,
+    .section4 .main_r button {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    /* Секция 5 (Get In Touch) */
+    .forma {
+        width: 100%;
+        max-width: 350px;
+    }
+}
